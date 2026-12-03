@@ -60,71 +60,107 @@ I'm a **BCA graduate and aspiring Data Analyst / Python Developer** passionate a
 
 ---
 
-## 🚀 Featured Projects
+# 🚀 Flagship Project
 
-### 🧠 NexCode AI
+## 🧠 NexCode AI
 
-**Autonomous AI Software Engineering & Code Reliability Platform**
+### Autonomous AI Software Engineering & Code Reliability Platform
 
-> Analyze → Understand → Test → Detect → Repair → Validate
+> **Analyze → Understand → Test → Detect → Repair → Validate**
 
-NexCode AI is my flagship project focused on building an intelligent software engineering platform capable of analyzing real-world repositories, understanding codebases, detecting issues, generating tests, identifying failures and assisting with automated code repair.
+NexCode AI is an advanced software engineering platform designed to analyze real-world repositories and assist across the software development lifecycle.
 
-**Focus Areas:**
+The goal is to build an AI engineering system that goes beyond simple code generation by **understanding, testing, diagnosing, repairing and validating software**.
 
-- 🔍 Repository & code analysis
-- 🧪 Automated test intelligence
-- 🐛 Bug and issue detection
-- 🔧 AI-assisted code repair
-- ✅ Validation & testing
-- 🤖 Multi-agent software engineering
-- 🏗️ Real-world repository analysis
+### ⚡ Core Pipeline
+
+```text
+📂 Repository
+      ↓
+🔍 Repository Scanning
+      ↓
+🧠 Code Understanding
+      ↓
+🧪 Test Intelligence
+      ↓
+🐛 Issue Detection
+      ↓
+🔧 Automated Repair
+      ↓
+✅ Validation
+      ↓
+🚀 Reliable Software
+```
+
+### 🛠️ Engineering Capabilities
+
+| Capability | Purpose |
+|---|---|
+| 🔍 Repository Analysis | Understand project structure and source code |
+| 🧠 Code Intelligence | Analyze modules, dependencies and relationships |
+| 🧪 Test Intelligence | Analyze tests and identify testing gaps |
+| 🐛 Issue Detection | Detect potential code and quality issues |
+| 🔧 Repair Engine | Assist with automated code corrections |
+| ✅ Validation | Verify changes through testing |
+| 🤖 AI Agents | Coordinate specialized software-engineering tasks |
+
+### 🎯 Vision
+
+> **Build an AI engineering system that doesn't just generate code — it understands, tests, diagnoses, repairs and validates real software.**
+
+[![View NexCode AI](https://img.shields.io/badge/View%20Project-NexCode%20AI-00D9FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PrathviNaik23)
 
 ---
 
-### 📊 Superstore Sales Analysis
+# 📊 Featured Data & AI Projects
+
+## 📈 Superstore Sales Analysis
 
 **Data Analytics | Excel | SQL | Power BI**
 
 An end-to-end business analytics project focused on transforming raw sales data into actionable business insights.
 
-**Key Areas:**
+### Key Areas
 
-- Sales & profit analysis
-- Product performance
-- Customer segmentation
-- Regional performance
-- KPI development
-- Interactive Power BI dashboard
-- Business-oriented insights
+- 📊 Sales & profit analysis
+- 📦 Product performance
+- 👥 Customer segmentation
+- 🌎 Regional performance
+- 🎯 KPI development
+- 📈 Interactive Power BI dashboard
+- 💡 Business-oriented insights
+
+[![View Project](https://img.shields.io/badge/View%20Project-2196F3?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PrathviNaik23)
 
 ---
 
-### 🛡️ Fraud & Anomaly Intelligence
+## 🛡️ Fraud & Anomaly Intelligence
 
 **Python | Machine Learning | XGBoost | Random Forest | Isolation Forest**
 
 An AI/ML project focused on detecting fraudulent transactions and unusual behavioral patterns.
 
-**Key Areas:**
+### Key Areas
 
-- Fraud detection
-- Anomaly detection
-- Feature engineering
-- Behavioral analysis
-- Velocity features
-- Ensemble modeling
-- Model evaluation
+- 🚨 Fraud detection
+- 🔍 Anomaly detection
+- ⚙️ Feature engineering
+- 🧠 Behavioral analysis
+- ⚡ Velocity features
+- 🌳 Ensemble modeling
+- 📊 Model evaluation
+
+[![View Project](https://img.shields.io/badge/View%20Project-2196F3?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PrathviNaik23)
 
 ---
 
-### 🌦️ Weather Web App
+## 🌦️ Weather Web App
 
 **HTML | CSS | JavaScript | API Integration**
 
-A responsive weather application that retrieves real-time weather information through an external API.
+A responsive weather application that retrieves weather information through an external API.
 
-**Features:**
+### Features
 
 - 🌤️ Current weather
 - 🌡️ Temperature
@@ -133,37 +169,39 @@ A responsive weather application that retrieves real-time weather information th
 - 🔎 City-based search
 - 📱 Responsive interface
 
+[![View Project](https://img.shields.io/badge/View%20Project-2196F3?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PrathviNaik23)
+
 ---
 
-## 🔥 Currently Building
+# 🔥 Currently Building
 
-### `NexCode AI`
+## `NexCode AI`
 
-I'm currently developing **NexCode AI** as a portfolio-grade AI software engineering platform.
+I'm actively developing **NexCode AI** as a portfolio-grade AI software engineering platform.
+
+Current development areas include:
 
 ```text
-Repository
-    ↓
+Repository Intelligence
+        ↓
 Code Analysis
-    ↓
-Code Understanding
-    ↓
+        ↓
 Test Intelligence
-    ↓
+        ↓
 Issue Detection
-    ↓
-Automated Repair
-    ↓
+        ↓
+Repair & Reasoning
+        ↓
 Validation
-    ↓
-Reliable Software
+        ↓
+Software Reliability
 ```
 
-The goal is to move beyond simple code-generation tools and build a system that can work with **real-world software repositories**.
+The project is designed around real-world repository analysis rather than simple isolated coding questions.
 
 ---
 
-## 📚 Currently Learning
+# 📚 Currently Learning
 
 - Advanced SQL
 - Data Analytics
@@ -177,22 +215,27 @@ The goal is to move beyond simple code-generation tools and build a system that 
 
 ---
 
-## 🎯 Career Focus
+# 🎯 Career Focus
 
-I'm currently focused on building strong, practical skills for roles in:
+I'm building my skills toward opportunities in:
 
-- 📊 Data Analytics
-- 🤖 Data Science
-- 🧠 AI / ML
-- 🐍 Python Development
-- ⚙️ AI Engineering
-- 💻 Software Development
+```text
+📊 Data Analytics
+        +
+🐍 Python Development
+        +
+🤖 AI / ML
+        +
+🧠 AI Engineering
+        +
+💻 Software Development
+```
 
-I'm especially interested in projects where **data, automation and AI come together to solve real-world problems**.
+I'm particularly interested in projects where **data, automation and AI come together to solve real-world problems**.
 
 ---
 
-## 📈 GitHub Stats
+# 📈 GitHub Stats
 
 ![Prathvi's GitHub Stats](https://github-readme-stats.vercel.app/api?username=PrathviNaik23&show_icons=true&theme=tokyonight&hide_border=true)
 
@@ -200,27 +243,27 @@ I'm especially interested in projects where **data, automation and AI come toget
 
 ---
 
-## 📊 GitHub Activity
+# 📊 GitHub Activity
 
 ![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=PrathviNaik23&theme=tokyo-night&hide_border=true)
 
 ---
 
-## 🐍 Contribution Snake
+# 🐍 Contribution Snake
 
 ![GitHub Contribution Snake](https://raw.githubusercontent.com/PrathviNaik23/PrathviNaik23/output/github-contribution-grid-snake.svg)
 
-> **Note:** The snake animation requires a GitHub Actions workflow in this profile repository.
+> The contribution snake requires a GitHub Actions workflow in this profile repository.
 
 ---
 
-## 🤝 Let's Connect
+# 🤝 Let's Connect
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PrathviNaik23)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prathvi-naik-96737)
 
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:naikprathvi361@gmail.com)
+[![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:naikprathvi361@gmail.com)
 
 ---
 
