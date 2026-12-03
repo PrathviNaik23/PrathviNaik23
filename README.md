@@ -1,24 +1,12 @@
 # 👋 Hi, I'm Prathvi Naik
 
-\<div align="center">
-
 ### 🚀 Data Analyst | Python Developer | AI/ML Enthusiast
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Turning+Data+into+Insights+%F0%9F%93%8A;Building+Intelligent+Python+Applications+%F0%9F%90%8D;Exploring+AI%2FML+%26+Automation+%F0%9F%A4%96;Building+NexCode+AI+%F0%9F%9A%80](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=700\&lines=Turning+Data+into+Insights+%F0%9F%93%8A;Building+Intelligent+Python+Applications+%F0%9F%90%8D;Exploring+AI%2FML+%26+Automation+%F0%9F%A4%96;Building+NexCode+AI+%F0%9F%9A%80)" alt="Typing SVG" />
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Turning+Data+into+Insights+%F0%9F%93%8A;Building+Intelligent+Python+Applications+%F0%9F%90%8D;Exploring+AI%2FML+%26+Automation+%F0%9F%A4%96;Building+NexCode+AI+%F0%9F%9A%80)
 
-\<br>
-
-\<a href="[https://github.com/PrathviNaik23](https://github.com/PrathviNaik23)">
-\<img src="[https://img.shields.io/badge/GitHub-PrathviNaik23-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-PrathviNaik23-181717?style=for-the-badge\&logo=github)" alt="GitHub">
-\</a>
-\<a href="[https://www.linkedin.com/in/prathvi-naik-96737](https://www.linkedin.com/in/prathvi-naik-96737)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Prathvi%20Naik-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Prathvi%20Naik-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn">
-\</a>
-\<a href="mailto\:naikprathvi361\@gmail.com">
-\<img src="[https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge\&logo=gmail)" alt="Email">
-\</a>
-
-\</div>
+[![GitHub](https://img.shields.io/badge/GitHub-PrathviNaik23-181717?style=for-the-badge&logo=github)](https://github.com/PrathviNaik23)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Prathvi%20Naik-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/prathvi-naik-96737)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail)](mailto:naikprathvi361@gmail.com)
 
 ---
 
@@ -42,33 +30,33 @@ I'm a **BCA graduate and aspiring Data Analyst / Python Developer** passionate a
 
 ### 💻 Programming
 
-
-
-\
-
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 
 ### 📊 Data Analytics
 
-
-
-
-\
-
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
 ### 🌐 Web Development
 
-
-
-\
-
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 
 ### 🛠️ Tools
 
-
-
-
-\
-
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
 ---
 
@@ -193,14 +181,12 @@ The goal is to move beyond simple code-generation tools and build a system that 
 
 I'm currently focused on building strong, practical skills for roles in:
 
-```text
-📊 Data Analytics
-🤖 Data Science
-🧠 AI / ML
-🐍 Python Development
-⚙️ AI Engineering
-💻 Software Development
-```
+- 📊 Data Analytics
+- 🤖 Data Science
+- 🧠 AI / ML
+- 🐍 Python Development
+- ⚙️ AI Engineering
+- 💻 Software Development
 
 I'm especially interested in projects where **data, automation and AI come together to solve real-world problems**.
 
@@ -208,33 +194,21 @@ I'm especially interested in projects where **data, automation and AI come toget
 
 ## 📈 GitHub Stats
 
-\<div align="center">
+![Prathvi's GitHub Stats](https://github-readme-stats.vercel.app/api?username=PrathviNaik23&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<img src="[https://github-readme-stats.vercel.app/api?username=PrathviNaik23&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=PrathviNaik23\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="180" alt="GitHub Stats">
-
-\<img src="[https://github-readme-streak-stats.herokuapp.com/?user=PrathviNaik23&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=PrathviNaik23\&theme=tokyonight\&hide_border=true)" height="180" alt="GitHub Streak">
-
-\</div>
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=PrathviNaik23&theme=tokyonight&hide_border=true)
 
 ---
 
 ## 📊 GitHub Activity
 
-\<div align="center">
-
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=PrathviNaik23&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=PrathviNaik23\&theme=tokyo-night\&hide_border=true)" alt="GitHub Activity Graph">
-
-\</div>
+![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=PrathviNaik23&theme=tokyo-night&hide_border=true)
 
 ---
 
 ## 🐍 Contribution Snake
 
-\<div align="center">
-
-\<img src="[https://raw.githubusercontent.com/PrathviNaik23/PrathviNaik23/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/PrathviNaik23/PrathviNaik23/output/github-contribution-grid-snake.svg)" alt="GitHub Contribution Snake">
-
-\</div>
+![GitHub Contribution Snake](https://raw.githubusercontent.com/PrathviNaik23/PrathviNaik23/output/github-contribution-grid-snake.svg)
 
 > **Note:** The snake animation requires a GitHub Actions workflow in this profile repository.
 
@@ -242,26 +216,16 @@ I'm especially interested in projects where **data, automation and AI come toget
 
 ## 🤝 Let's Connect
 
-\<div align="center">
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PrathviNaik23)
 
-\<a href="[https://github.com/PrathviNaik23](https://github.com/PrathviNaik23)">
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub">
-\</a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prathvi-naik-96737)
 
-\<a href="[https://www.linkedin.com/in/prathvi-naik-96737](https://www.linkedin.com/in/prathvi-naik-96737)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"> \</a>
-
-\<a href="mailto\:naikprathvi361\@gmail.com"> \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"> \</a>
-
-\</div>
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:naikprathvi361@gmail.com)
 
 ---
-
-\<div align="center">
 
 ### 🚀 Building. Learning. Analyzing. Automating.
 
 **Thanks for visiting my profile!**
 
 ⭐ Feel free to explore my repositories and connect with me.
-
-\</div>
