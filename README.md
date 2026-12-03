@@ -285,7 +285,7 @@ Real-World Impact
 
 ---
 
-# 📊 GitHub Analytics
+# 📈 GitHub Analytics
 
 ![Prathvi's GitHub Stats](https://github-readme-stats.vercel.app/api?username=PrathviNaik23&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=818CF8&text_color=CBD5E1)
 
@@ -295,7 +295,7 @@ Real-World Impact
 
 # 📈 Contribution Activity
 
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=PrathviNaik23&theme=tokyo-night&hide_border=true&bg_color=0F172A&color=38BDF8&line=818CF8&point=FFFFFF)
+![GitHub Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=PrathviNaik23&theme=tokyo-night&hide_border=true&bg_color=0F172A&color=38BDF8&line=818CF8&point=FFFFFF)
 
 ---
 
