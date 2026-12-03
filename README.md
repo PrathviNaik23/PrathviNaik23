@@ -303,8 +303,6 @@ Real-World Impact
 
 ![GitHub Contribution Snake](https://raw.githubusercontent.com/PrathviNaik23/PrathviNaik23/output/github-contribution-grid-snake.svg)
 
-> The contribution snake requires a GitHub Actions workflow in this profile repository.
-
 ---
 
 # 🤝 Let's Connect
